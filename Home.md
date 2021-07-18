@@ -12,5 +12,5 @@ query 136MB 1784052milliseconds
 
 spell 531 MB 2942841milliseconds
 
-suggest 710 MB 166352miliseconds
+suggest 710 MB 166352milliseconds
 
