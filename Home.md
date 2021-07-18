@@ -10,7 +10,7 @@ Benchmark
 
 query 136MB 1784052milliseconds
 
-spell 531 MB 2942841milliseconds
+spell 531MB 2942841milliseconds
 
-suggest 710 MB 166352milliseconds
+suggest 710MB 166352milliseconds
 
