@@ -9,6 +9,8 @@ Benchmark
 ####Index Size
 
 query 136MB 1784052milliseconds
+
 spell 531 MB 
+
 suggest 710 MB
 
