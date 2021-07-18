@@ -4,7 +4,7 @@ Benchmark
 
 ###Product Catalogue
 
-685323 triples, 4893245 milliseconds
+685323 triples, 4893245milliseconds
 
 ####Index Size
 
