@@ -8,9 +8,20 @@ Benchmark
 
 ####Index Size
 
-query 136MB 1784052milliseconds
+| component        | Size (MB)           | time (ms)  |
+| ------------- |:-------------:| -----:|
+| query      | 136      | 1784052 |
+| spell      | 531      |   2942841 |
+| suggest    | 710      |    166352 |
 
-spell 531MB 2942841milliseconds
+###Professor Catalogue
 
-suggest 710MB 166352milliseconds
+? triples, ?milliseconds
 
+####Index Size
+
+| component        | Size (MB)           | time (ms)  |
+| ------------- |:-------------:| -----:|
+| query      | 280      | ? |
+| spell      | 1.130      |   ? |
+| suggest    | 3.030      |    ? |
