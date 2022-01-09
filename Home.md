@@ -35,5 +35,5 @@ Benchmark
 | component        | Size         | time (ms)  |
 | ------------- |:-------------:| -----:|
 | query      | 39.1 GB      | 326745598  |
-| spell      | 1.130      |   ? |
-| suggest    | 3.030      |    ? |
+| spell      | ?     |   ? |
+| suggest    | ?      |    ? |
